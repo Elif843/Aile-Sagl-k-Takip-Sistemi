@@ -1,0 +1,88 @@
+body {
+    font-family: Arial;
+    text-align: center;
+
+    background-image: url("img/hastane.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    margin: 0;
+    padding: 0;
+}
+
+/* Başlık */
+h1 {
+    color: #2c3e50;
+    margin-top: 20px;
+}
+
+/* Form alanı */
+.form {
+    margin: 20px;
+}
+
+/* Inputlar */
+input {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Ekle butonu */
+button {
+    padding: 10px 15px;
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Liste */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Liste elemanları */
+li {
+    background: rgba(255, 255, 255, 0.85);
+    margin: 10px auto;
+    padding: 10px;
+    width: 350px;
+    border-radius: 10px;
+}
+
+/* Sil butonu */
+li button {
+    margin-left: 10px;
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Başlık + form kutu görünümü */
+h1, h2, .form {
+    background: rgba(255, 255, 255, 0.8);
+    display: inline-block;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+}
+#sayac {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+
+    background: rgba(255,255,255,0.9);
+    padding: 8px 12px;
+    border-radius: 10px;
+    font-size: 14px;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}

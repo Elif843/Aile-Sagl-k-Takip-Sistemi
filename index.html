@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Aile Sağlık Takip Sistemi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🏥 Aile Sağlık Takip Sistemi</h1>
+
+    <img src="hastane.jpg" width="300">
+
+    <!-- 📊 SAYAC ALANI (JS dolduracak) -->
+    <div id="sayac"></div>
+
+    <div class="form">
+        <input type="text" id="isim" placeholder="Kişi adı">
+        <input type="number" id="yas" placeholder="Yaş">
+        <input type="number" id="boy" placeholder="Boy (cm)">
+        <input type="text" id="kilo" placeholder="Kilo">
+        <button onclick="ekle()">Ekle</button>
+    </div>
+
+    <!-- 🔍 ARAMA SİSTEMİ -->
+    <input type="text" id="arama" onkeyup="ara()" placeholder="İsim ara...">
+
+    <h2>Aile Listesi</h2>
+    <ul id="liste"></ul>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
